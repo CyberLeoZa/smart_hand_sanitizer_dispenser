@@ -48,7 +48,7 @@ The Node-RED dashboard displays:
 
 ## Documentation
 
-📄[Project Presentation](https://github.com/Grimmerd1/Smart_Hand_Sanitizer_Dispenser/blob/main/Smart%20Hand%20Sanitizer%20Dispenser.pdf)
+📄[Project Presentation](https://github.com/CyberLeoZa/Smart_Hand_Sanitizer_Dispenser/blob/main/Smart%20Hand%20Sanitizer%20Dispenser.pdf)
 
 ## Video
 
