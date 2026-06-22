@@ -33,7 +33,7 @@ User → Ultrasonic Sensor → ESP32 → MQTT Broker → Node-RED Dashboard
 * Sanitizer level ≥ 30% → Green LED
 * Sanitizer level < 30% → Red LED warning
 
-![image alt](https://github.com/Grimmerd1/Smart_Hand_Sanitizer_Dispenser/blob/main/code.png?raw=true)
+![image alt](https://github.com/CyberLeoZa/Smart_Hand_Sanitizer_Dispenser/blob/main/code.png?raw=true)
 
 ## Dashboard
 
@@ -43,8 +43,8 @@ The Node-RED dashboard displays:
 * Distance gauge
 * LED status indicator
 
-![image alt](https://github.com/Grimmerd1/Smart_Hand_Sanitizer_Dispenser/blob/main/alcohol_level_1.png?raw=true)
-![image alt](https://github.com/Grimmerd1/Smart_Hand_Sanitizer_Dispenser/blob/main/alcohol_level_2.png?raw=true)
+![image alt](https://github.com/CyberLeoZa/Smart_Hand_Sanitizer_Dispenser/blob/main/alcohol_level_1.png?raw=true)
+![image alt](https://github.com/CyberLeoZa/Smart_Hand_Sanitizer_Dispenser/blob/main/alcohol_level_2.png?raw=true)
 
 ## Documentation
 
